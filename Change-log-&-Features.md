@@ -7,6 +7,8 @@ Completely rewritten the application
 + Options
 + Shuffle
 + Full keyboard navigation
++ Peak Answer
++ Navigate questions
 
 [Download Release 1.0](https://github.com/MustafaHi/Betakat/releases/tag/1.0)
 
