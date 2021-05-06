@@ -1,3 +1,9 @@
+___06-05-2021_ - [Update 02 - Version 1.0+](https://github.com/MustafaHi/Betakat/commit/837d437411bb1d96698fa81682d81927f63fd55e)__  
+
+Icon and Framework update
+
+---
+
 ___17-03-2021_ - [Update 01 - Version 1.0](https://github.com/MustafaHi/Betakat/commit/14bcf85397c8ae56fccffba2fc1705566978dd63)__  
 
 Completely rewritten the application
