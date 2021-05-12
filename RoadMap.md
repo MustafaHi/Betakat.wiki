@@ -1,6 +1,6 @@
 - Timed run
-- Statistics see how fast you answer..
-- New Icon
-- UI Improvements
+- Statistics see how fast you answer.
+- ~~New Icon~~
+- ~~UI Improvements~~
 - Image & Markdown support
 - Shortcut to toggle Shuffle, might discard the options view and change the database layout then.
