@@ -21,5 +21,5 @@
 
 ## Options
 
-- if Normalize letters enabled `a` == `A`
+- if Normalize letters enabled `a` == `A` (case insensitive)
 - Randomize will shuffle the questions without changing their order.
