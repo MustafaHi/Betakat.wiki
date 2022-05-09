@@ -2,6 +2,8 @@ ___06-05-2021_ - [Update 02 - Version 1.0+](https://github.com/MustafaHi/Betakat
 
 Icon and Framework update
 
+[Download Release 1.0+](https://github.com/MustafaHi/Betakat/releases/tag/1.0%2B)
+
 ---
 
 ___17-03-2021_ - [Update 01 - Version 1.0](https://github.com/MustafaHi/Betakat/commit/14bcf85397c8ae56fccffba2fc1705566978dd63)__  
